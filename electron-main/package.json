@@ -46,7 +46,7 @@
     "electron-updater": "^6.8.9",
     "electron-vite": "^5.0.0",
     "eslint-config-standard-universal": "^1.0.10",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "native": "workspace:*",
     "rollup-plugin-license": "^3.7.1",
     "torrent-client": "workspace:*",
